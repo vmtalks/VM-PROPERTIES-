@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VM Properties - Kalyan</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif}
+body{background:#f6f7f9;color:#111;padding-bottom:80px}
+header{position:sticky;top:0;background:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 1px 10px rgba(0,0,0,.06);z-index:10}
+.logo{font-weight:800;font-size:20px}.logo span{color:#16a34a}
+.search{margin:12px 16px;background:#fff;border-radius:12px;padding:12px;display:flex;gap:8px;border:1px solid #eee}
+.search input{border:none;outline:none;flex:1;font-size:14px}
+.search button{background:#16a34a;color:#fff;border:none;padding:8px 14px;border-radius:8px;font-weight:700}
+.filters{display:flex;gap:8px;overflow:auto;padding:0 16px 10px}.filters button{white-space:nowrap;border:1px solid #ddd;background:#fff;padding:7px 14px;border-radius:20px}
+.filters button.active{background:#111;color:#fff}
+.card{background:#fff;margin:0 16px 16px;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.06);cursor:pointer}
+.card img,.card video{width:100%;height:220px;object-fit:cover;display:block}
+.media{position:relative}.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.6);color:#fff;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px}
+.badge{position:absolute;top:10px;left:10px;background:#fff;padding:5px 10px;border-radius:20px;font-size:11px;font-weight:700}
+.card-body{padding:14px}
+.card-body h3{font-size:18px}.price{color:#16a34a;font-weight:800;font-size:18px;margin:6px 0 2px}.loc{color:#666;font-size:13px}
+.meta{display:flex;gap:10px;margin-top:10px}.meta span{background:#f1f5f9;padding:5px 10px;border-radius:20px;font-size:12px}
+/* Detail */
+#detail{display:none;background:#fff;min-height:100vh}
+.detail-img{width:100%;height:280px;object-fit:cover}.thumbs{display:flex;gap:8px;padding:10px;overflow:auto}.thumbs img{width:80px;height:60px;object-fit:cover;border-radius:8px}
+.d-body{padding:16px}.back{padding:12px 16px;cursor:pointer;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:12px 0}td{padding:10px;border-bottom:1px solid #eee;font-size:14px}td:last-child{text-align:right;font-weight:700}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;padding:12px;display:flex;gap:10px;box-shadow:0 -2px 10px rgba(0,0,0,.08)}
+.sticky button{flex:1;padding:13px;border-radius:12px;border:none;font-weight:800}.call{background:#fff;border:1px solid #ddd!important}.wa{background:#16a34a;color:#fff}
+/* Admin */
+#admin{display:none;padding:16px}#admin input,#admin textarea,#admin select{width:100%;padding:12px;margin:6px 0;border:1px solid #ddd;border-radius:10px}
+.btn{background:#111;color:#fff;padding:12px;border:none;border-radius:10px;width:100%;font-weight:700;margin-top:8px}
+.admin-card{background:#fff;padding:12px;border-radius:12px;margin:10px 0;display:flex;justify-content:space-between;align-items:center}
+.admin-card button{padding:6px 10px;border-radius:8px;border:none;background:#fee2e2;margin-left:5px}
+</style>
+</head>
+<body>
+<header><div class="logo">VM <span>Properties</span></div><div onclick="showAdmin()">⚙️ Admin</div></header>
+
+<div id="home">
+<div class="search"><input id="searchInput" placeholder="Search Kalyan, Dombivli..." oninput="render()"><button onclick="render()">Search</button></div>
+<div class="filters">
+<button class="active" onclick="setFilter('All',this)">All</button>
+<button onclick="setFilter('Under Construction',this)">Under Construction</button>
+<button onclick="setFilter('Ready to Move',this)">Ready to Move</button>
+<button onclick="setFilter('1 BHK',this)">1 BHK</button>
+<button onclick="setFilter('2 BHK',this)">2 BHK</button>
+<button onclick="setFilter('3 BHK',this)">3 BHK</button>
+</div>
+<div id="list"></div>
+<div style="text-align:center;color:#888;font-size:13px;padding:20px">VM Properties • Kalyan, Maharashtra<br>100% Verified • RERA Approved Projects</div>
+</div>
+
+<div id="detail"></div>
+
+<div id="admin">
+<h2>Admin Panel - Easy Handle</h2>
+<p style="color:#666;font-size:13px">Yaha se naya project add / delete kar sakte ho. Sab auto save hoga.</p>
+<input id="pName" placeholder="Project Name - Ex: Sunrise Heights">
+<input id="pPrice" placeholder="Price - Ex: 58 Lakhs onwards">
+<input id="pLoc" placeholder="Location - Ex: Kalyan West">
+<select id="pBHK"><option>2 BHK</option><option>1 BHK</option><option>3 BHK</option></select>
+<select id="pStatus"><option>Under Construction</option><option>Ready to Move</option></select>
+<input id="pArea" placeholder="Carpet Area - Ex: 650 sq ft">
+<input id="pEmi" placeholder="EMI - Ex: 48,000 / month">
+<input id="pImg" placeholder="Photo / Video Link paste karo (image URL ya YouTube link)">
+<textarea id="pDesc" placeholder="Details - Price Breakup, Amenities, Possession..."></textarea>
+<button class="btn" onclick="addProject()">+ Add Project - Website pe Live karo</button>
+<h3 style="margin-top:20px">Tere Projects</h3>
+<div id="adminList"></div>
+<button class="btn" style="background:#eee;color:#111" onclick="location.hash='';location.reload()">← Website pe Wapas Jao</button>
+</div>
+
+<div class="sticky" id="stickyBar" style="display:none">
+<button class="call" onclick="callNow()">📞 Call Now</button>
+<button class="wa" onclick="bookVisit()">WhatsApp - Book Site Visit</button>
+</div>
+
+<script>
+let projects = JSON.parse(localStorage.getItem('vm_projects')||'null') || [
+{name:"Sunrise Heights",price:"₹58 Lakhs onwards",loc:"Kalyan West",bhk:"2 BHK",status:"Under Construction",area:"650 sq ft",emi:"₹48,000 / month",img:"https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",desc:"Possession: Dec 2026 | Amenities: Gym, Parking, Lift, Clubhouse | Price Breakup: Base 52L + Stamp Duty 3L + GST 3L = 58L"},
+{name:"Shree Ganesh Residency",price:"₹38 Lakhs onwards",loc:"Kalyan East",bhk:"1 BHK",status:"Ready to Move",area:"420 sq ft",emi:"₹31,000 / month",img:"https://images.unsplash.com/photo-1515263487990-61b07816b324?w=800&q=80",desc:"Ready to Move | Near Station 5 min | Amenities: Lift, Parking, Security"},
+{name:"Green Valley Homes",price:"₹82 Lakhs onwards",loc:"Dombivli East",bhk:"3 BHK",status:"Under Construction",area:"890 sq ft",emi:"₹67,000 / month",img:"https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",desc:"Possession: June 2027 | Amenities: Pool, Gym, Kids Play, Clubhouse"}
+];
+let filter='All', current=null;
+function save(){localStorage.setItem('vm_projects',JSON.stringify(projects))}
+function setFilter(f,el){filter=f;document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));el.classList.add('active');render()}
+function render(){
+let q=document.getElementById('searchInput').value.toLowerCase();
+let list=document.getElementById('list');list.innerHTML='';
+projects.filter(p=>{
+if(filter!=='All' && p.status!==filter && p.bhk!==filter) return false;
+if(q && !p.name.toLowerCase().includes(q) && !p.loc.toLowerCase().includes(q)) return false;
+return true;
+}).forEach((p,i)=>{
+let idx=projects.indexOf(p);
+list.innerHTML+=`<div class="card" onclick="openDetail(${idx})"><div class="media"><img src="${p.img}"><div class="badge">${p.status} • RERA</div><div class="play">▶</div></div><div class="card-body"><h3>${p.name}</h3><div class="price">${p.price}</div><div class="loc">📍 ${p.loc}</div><div class="meta"><span>${p.bhk}</span><span>${p.area}</span><span>EMI ${p.emi}</span></div></div></div>`;
+});
+renderAdmin();
+}
+function openDetail(i){
+current=projects[i];let p=current;
+document.getElementById('home').style.display='none';
+let d=document.getElementById('detail');d.style.display='block';
+document.getElementById('stickyBar').style.display='flex';
+d.innerHTML=`<div class="back" onclick="goHome()">← Back</div><img class="detail-img" src="${p.img}"><div class="thumbs"><img src="${p.img}"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=400"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400"></div><div class="d-body"><h2>${p.name}</h2><div class="price" style="font-size:22px">${p.price}</div><p>📍 ${p.loc} • ${p.status} • RERA Approved</p><div class="meta"><span>${p.bhk}</span><span>${p.area}</span><span>EMI ${p.emi}</span></div><h3 style="margin-top:16px">Photos | Videos | Floor Plan</h3><p style="color:#555;margin-top:6px">Video dekhne ke liye upar photo pe Play dabao. Floor Plan Admin se add hoga.</p><h3 style="margin-top:16px">Price Breakup</h3><table><tr><td>Base Price</td><td>${p.price}</td></tr><tr><td>Stamp Duty + GST</td><td>Included</td></tr><tr><td>Total</td><td>${p.price}</td></tr></table><h3>Amenities</h3><p>Gym • Parking • Lift • Clubhouse • Security • Power Backup</p><h3 style="margin-top:12px">Details</h3><p>${p.desc}</p><br><br></div>`;
+window.scrollTo(0,0);
+}
+function goHome(){document.getElementById('detail').style.display='none';document.getElementById('home').style.display='block';document.getElementById('stickyBar').style.display='none'}
+function callNow(){alert('Call: VM Properties - Apna number yaha daal dena')}
+function bookVisit(){let msg=encodeURIComponent('Hi, Mujhe '+current.name+' ('+current.loc+') me Site Visit book karni hai. Price: '+current.price);window.open('https://wa.me/919999999999?text='+msg)}
+function showAdmin(){document.getElementById('home').style.display='none';document.getElementById('detail').style.display='none';document.getElementById('admin').style.display='block';document.getElementById('stickyBar').style.display='none'}
+function addProject(){
+let p={name:document.getElementById('pName').value||'New Project',price:document.getElementById('pPrice').value||'₹ Price',loc:document.getElementById('pLoc').value||'Kalyan',bhk:document.getElementById('pBHK').value,status:document.getElementById('pStatus').value,area:document.getElementById('pArea').value||'650 sq ft',emi:document.getElementById('pEmi').value||'EMI',img:document.getElementById('pImg').value||'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800',desc:document.getElementById('pDesc').value||'Details'};
+projects.unshift(p);save();render();alert('Ho gaya! Project Live ho gaya ✅');location.hash='';location.reload();
+}
+function renderAdmin(){
+let al=document.getElementById('adminList');if(!al) return;al.innerHTML='';
+projects.forEach((p,i)=>{al.innerHTML+=`<div class="admin-card"><div><b>${p.name}</b><br><small>${p.price} • ${p.loc}</small></div><div><button onclick="delProject(${i})">Delete 🗑️</button></div></div>`});
+}
+function delProject(i){if(confirm('Delete karu?')){projects.splice(i,1);save();render()}}
+if(location.hash==='#admin') showAdmin();
+render();
+</script>
+</body>
+</html>
