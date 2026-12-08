@@ -3,136 +3,145 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VM Properties - Kalyan | Dombivli All Projects</title>
+<title>VM Properties - Kalyan | Dombivli</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f5f5f5}
-.header{background:#0a1931;color:#fff;padding:20px;text-align:center;position:sticky;top:0;z-index:100}
-.header h1{color:#ffc300;font-size:26px}
-.hero{background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=900');background-size:cover;color:#fff;padding:45px 20px;text-align:center}
+body{background:#f2f2f2}
+.header{background:#0a1931;color:#fff;padding:16px;text-align:center;position:sticky;top:0;z-index:100}
+.header h1{color:#ffc300;font-size:24px}
+.hero{background:#0a1931;color:#fff;padding:30px 15px;text-align:center}
 .btn{display:inline-block;background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px 5px}
-.btn2{background:#fff;color:#0a1931}
-.filter{padding:15px;text-align:center;background:#fff;position:sticky;top:78px;z-index:99}
-.filter button{padding:10px 18px;margin:5px;border:0;border-radius:20px;background:#eee;font-weight:bold;cursor:pointer}
+.btn2{background:#ffc300;color:#000}
+.filter{padding:12px;text-align:center;background:#fff;position:sticky;top:66px;z-index:99;overflow-x:auto;white-space:nowrap}
+.filter button{padding:10px 16px;margin:4px;border:0;border-radius:20px;background:#eee;font-weight:bold}
 .filter button.active{background:#0a1931;color:#fff}
-.projects{padding:20px;max-width:1100px;margin:auto}
-.sec-title{font-size:22px;margin:25px 0 15px;color:#0a1931;border-left:5px solid #ffc300;padding-left:10px}
-.card{background:#fff;border-radius:12px;overflow:hidden;margin-bottom:22px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
-.card img{width:100%;height:210px;object-fit:cover}
-.card-body{padding:16px}
+.projects{padding:15px;max-width:1100px;margin:auto}
+.sec-title{font-size:20px;margin:20px 0 12px;color:#0a1931;border-left:5px solid #ffc300;padding-left:10px}
+.card{background:#fff;border-radius:14px;overflow:hidden;margin-bottom:18px;box-shadow:0 4px 12px rgba(0,0,0,.1);cursor:pointer}
+.card img{width:100%;height:230px;object-fit:cover;display:block;background:#ddd}
+.card-body{padding:15px}
 .badge{background:#ffc300;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}
 .price{color:#008000;font-weight:bold;font-size:18px;margin:8px 0}
-.video-box iframe{width:100%;height:210px;border:0;border-radius:8px;margin-top:10px}
-.form-sec{background:#0a1931;color:#fff;padding:30px 20px;text-align:center}
-.form-sec input,.form-sec select{width:90%;max-width:400px;padding:12px;margin:8px;border-radius:8px;border:0}
-.wa-float{position:fixed;bottom:20px;right:20px;background:#25D366;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;z-index:1000;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+.tap{color:#0a1931;font-size:13px;font-weight:bold}
+/* DETAIL PAGE */
+#detail{position:fixed;inset:0;background:#fff;z-index:200;overflow-y:auto;display:none;padding-bottom:100px}
+#detail img.main{width:100%;height:280px;object-fit:cover}
+.d-body{padding:18px;max-width:800px;margin:auto}
+.d-body h2{font-size:24px;margin:10px 0}
+.gallery{display:flex;gap:10px;overflow-x:auto;margin:12px 0}
+.gallery img{width:150px;height:100px;object-fit:cover;border-radius:10px;flex-shrink:0}
+.back{position:fixed;top:12px;left:12px;background:#fff;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer;z-index:210;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.amen{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.amen span{background:#eef2ff;padding:8px 12px;border-radius:20px;font-size:13px}
+.video-box iframe{width:100%;height:230px;border:0;border-radius:10px;margin:10px 0}
+.wa-float{position:fixed;bottom:20px;right:20px;background:#25D366;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;z-index:300;box-shadow:0 4px 10px rgba(0,0,0,.3)}
 </style>
 </head>
 <body>
 
-<div class="header"><h1>VM PROPERTIES</h1><p>Kalyan | Dombivli - Sab Projects Ek Jagah</p></div>
+<div class="header"><h1>VM PROPERTIES</h1><p>Kalyan | Dombivli - Sab Projects</p></div>
 
 <div class="hero">
-<h2>Kalyan & Dombivli Ke Live Projects</h2>
-<p>Best Price | RERA Approved | Free Site Visit | Loan Assistance</p>
+<h2>Kalyan & Dombivli Live Projects</h2>
+<p>Kisi bhi Project pe Tap karo - Full Details Khulega</p>
 <a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Site%20Visit%20karni%20hai">WhatsApp Karein</a>
 <a class="btn btn2" href="tel:8828121544">Call: 8828121544</a>
 </div>
 
 <div class="filter">
-<button class="active" onclick="show('all',this)">All Areas</button>
+<button class="active" onclick="show('all',this)">All</button>
 <button onclick="show('ke',this)">Kalyan East</button>
 <button onclick="show('kw',this)">Kalyan West</button>
 <button onclick="show('de',this)">Dombivli East</button>
 <button onclick="show('dw',this)">Dombivli West</button>
 </div>
 
-<div class="projects">
+<div class="projects" id="list"></div>
 
-<!-- KALYAN EAST -->
-<div class="area ke">
-<h2 class="sec-title">📍 KALYAN EAST</h2>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800"><div class="card-body"><span class="badge">MOST SELLING</span><h3>Davakhar Sereno - Malang Road</h3><p>12 Towers, 30 Floors, 40+ Amenities, Infinity Pool</p><div class="price">₹27.58 L onwards | 1,2,3 BHK</div><p>RERA: P51700080045 | Poss. Dec 2029</p><div class="video-box"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe></div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Davakhar%20Sereno%20Kalyan%20East%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=800"><div class="card-body"><span class="badge">NEW LAUNCH</span><h3>Saket World / Saket Anantam - Kalyan East</h3><p>Saket Group Premium, Station Ke Paas</p><div class="price">₹45 L onwards | 2,3 BHK</div><div class="video-box"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe></div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Saket%20Anantam%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800"><div class="card-body"><h3>Davakhar Elegance - Pisavli</h3><p>Main Road Touch, Ready Option Bhi</p><div class="price">₹28.2 L onwards | 1,2,3 BHK</div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Davakhar%20Elegance%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800"><div class="card-body"><h3>Regency Antilia Phase II - Kalyan East</h3><p>Regency Group Township</p><div class="price">₹52 L onwards | 2,3 BHK</div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Regency%20Antilia%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
+<!-- DETAIL PAGE -->
+<div id="detail">
+<div class="back" onclick="closeDetail()">← Back</div>
+<img class="main" id="d-img" src="">
+<div class="d-body">
+<span class="badge" id="d-badge">RERA APPROVED</span>
+<h2 id="d-name"></h2>
+<p id="d-loc" style="color:#666"></p>
+<div class="price" id="d-price"></div>
+<div class="gallery" id="d-gallery"></div>
+<h3>📋 Project Details</h3>
+<p id="d-desc" style="line-height:1.6;margin:10px 0"></p>
+<h3>✨ Amenities</h3>
+<div class="amen" id="d-amen"></div>
+<h3>📐 Configuration</h3>
+<p id="d-config" style="margin:10px 0;line-height:1.6"></p>
+<h3>🎥 Video Tour</h3>
+<div class="video-box"><iframe id="d-video" src="" allowfullscreen></iframe></div>
+<h3>📍 Location Advantage</h3>
+<p id="d-location" style="line-height:1.6;margin:10px 0"></p>
+<a class="btn" id="d-wa" href="#">WhatsApp pe Site Visit Book Karein</a>
+<a class="btn btn2" href="tel:8828121544">Call: 8828121544</a>
 </div>
-
-<!-- KALYAN WEST -->
-<div class="area kw">
-<h2 class="sec-title">📍 KALYAN WEST</h2>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"><div class="card-body"><span class="badge">NEW LAUNCH</span><h3>Sunteck Kalyan Harbour - Kalyan West</h3><p>Sunteck Realty, 7 Acre, 80% Open Space, 41 Floors</p><div class="price">₹39.99 L onwards | 1,2 BHK</div><p>RERA: P51700053312 | Poss. Dec 2031</p><div class="video-box"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe></div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Sunteck%20Kalyan%20Harbour%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"><div class="card-body"><span class="badge">BRANDED</span><h3>Godrej Riviera - Kalyan West</h3><p>Godrej Properties, Station Ke Paas</p><div class="price">₹48.14 L onwards | 1,2 BHK</div><p>Poss. Dec 2026</p><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Godrej%20Riviera%20Kalyan%20West%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"><div class="card-body"><h3>Tharwani Vedant Palacia - Kalyan West</h3><p>Ready To Move, Luxury 2,3 BHK</p><div class="price">₹1.12 Cr onwards | 2,3 BHK</div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Tharwani%20Vedant%20Palacia%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800"><div class="card-body"><h3>Shelar Supremus - Kalyan West</h3><p>New Launch, 2 Towers, 30 Floors</p><div class="price">₹56.14 L onwards | 1,2 BHK</div><p>Poss. Dec 2029 | RERA: PR1330002500941</p><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Shelar%20Supremus%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800"><div class="card-body"><h3>Sharda Serene - Kalyan West</h3><p>Budget Friendly, 4 Towers</p><div class="price">₹34 L onwards | 1,2 BHK</div><p>Poss. Dec 2028</p><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Sharda%20Serene%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800"><div class="card-body"><h3>Earth Park - Kalyan West</h3><p>1,2,3 BHK, Sab Budget Me</p><div class="price">₹33.3 L onwards | 1,2,3 BHK</div><p>Poss. Dec 2028</p><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Earth%20Park%20Kalyan%20West%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-</div>
-
-<!-- DOMBIVLI EAST -->
-<div class="area de">
-<h2 class="sec-title">📍 DOMBIVLI EAST</h2>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800"><div class="card-body"><span class="badge">PREMIUM</span><h3>Lodha Opulis - Dombivli East</h3><p>Lodha Group, 3 BHK Luxury</p><div class="price">₹1.55 Cr onwards | 3 BHK</div><p>Poss. May 2030</p><div class="video-box"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe></div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Lodha%20Opulis%20Dombivli%20East%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=800"><div class="card-body"><span class="badge">PRE-LAUNCH</span><h3>Haware Swarajya - Davdi Gaon, Dombivli East</h3><p>10 Acre, 70% Open Space, Kalyan-Shil Road</p><div class="price">₹31.99 L onwards | 1,2,3 BHK</div><p>RERA: PR1331012502333</p><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Haware%20Swarajya%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800"><div class="card-body"><h3>Rustomjee Urban Woods - Vicco Naka, Dombivli East</h3><p>Rustomjee Group, 8 Acre, Miyawaki Forest</p><div class="price">₹49 L onwards | 1,2,3 BHK</div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Rustomjee%20Urban%20Woods%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"><div class="card-body"><h3>Lodha Casa Premier - Kalyan Shil Road</h3><p>Lodha Palava, Behind Jupiter Hospital</p><div class="price">₹61 L onwards | 1,2 BHK</div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Lodha%20Casa%20Premier%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"><div class="card-body"><h3>Runwal Live In Style - Kalyan Shil Road</h3><p>3,4 BHK Duplex, Penthouse, Metro 2 Min</p><div class="price">₹1.35 Cr onwards | 3,4 BHK</div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Runwal%20Live%20In%20Style%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800"><div class="card-body"><h3>Crown Dombivli - Dombivli East</h3><p>Budget Me Best, RERA Approved</p><div class="price">₹39 L onwards | 1,2 BHK</div><p>Poss. Aug 2027 | RERA: P51700034861</p><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Crown%20Dombivli%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800"><div class="card-body"><h3>Sai World Dreams - Dombivli East</h3><p>Paradise Group, 4.6 Acre Township</p><div class="price">₹42 L onwards | 1,2,3 BHK</div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Sai%20World%20Dreams%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-</div>
-
-<!-- DOMBIVLI WEST -->
-<div class="area dw">
-<h2 class="sec-title">📍 DOMBIVLI WEST</h2>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800"><div class="card-body"><span class="badge">NEW LAUNCH</span><h3>Splendor Westend - Dombivli West</h3><p>New Launch Dec 2025, 1 Acre</p><div class="price">Call For Price | 1,2 BHK</div><p>Poss. 2030 | RERA: PR1330002501653</p><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Splendor%20Westend%20Dombivli%20West%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"><div class="card-body"><h3>Lodha Palava City - Dombivli West Side</h3><p>India Ka Sabse Bada Township, 1,2,3 BHK</p><div class="price">₹50 L onwards | 1,2,3 BHK</div><div class="video-box"><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe></div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Lodha%20Palava%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"><div class="card-body"><h3>Haware Amber Hills - Vadvali, Dombivli West</h3><p>New Launch, RERA Approved</p><div class="price">₹38 L onwards | 1,2 BHK</div><p>RERA: PM1330002501751</p><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Haware%20Amber%20Hills%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800"><div class="card-body"><h3>Venus Skky City - Dombivli West / East Border</h3><p>1,2 BHK + Jain Derasar, Station 3.5 KM</p><div class="price">₹35 L onwards | 1,2 BHK</div><a class="btn" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Venus%20Skky%20City%20me%20Site%20Visit%20karni%20hai">Site Visit Book Karein</a></div></div>
-</div>
-
-</div>
-
-<div class="form-sec">
-<h2>Free Site Visit Book Karein</h2><br>
-<input type="text" id="name" placeholder="Aapka Naam"><br>
-<select id="area"><option>Kalyan East</option><option>Kalyan West</option><option>Dombivli East</option><option>Dombivli West</option></select><br>
-<select id="proj"><option>Davakhar Sereno</option><option>Sunteck Kalyan Harbour</option><option>Godrej Riviera</option><option>Lodha Opulis</option><option>Rustomjee Urban Woods</option><option>Haware Swarajya</option><option>Lodha Palava</option><option>Other Project</option></select><br>
-<a class="btn" onclick="var n=document.getElementById('name').value;var a=document.getElementById('area').value;var p=document.getElementById('proj').value;window.open('https://wa.me/918828121544?text=Hi%2C%20Mai%20'+n+'%20hu.%20Mujhe%20'+a+'%20me%20'+p+'%20me%20Site%20Visit%20karni%20hai')">Book on WhatsApp</a>
 </div>
 
 <a class="wa-float" href="https://wa.me/918828121544?text=Hi%2C%20Mujhe%20Property%20leni%20hai">💬</a>
 
 <script>
+const projects=[
+{id:1,area:'ke',areaName:'Kalyan East',name:'Davakhar Sereno - Malang Road',price:'₹27.58 L onwards | 1,2,3 BHK',badge:'MOST SELLING',img:'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80',desc:'Davakhar Infrastructure ka 12 Acre ka bada township. 12 Towers, G+30 Floors. Mivan Construction, Zero Wastage Layout.',config:'1 BHK - 340 Sqft - 27.58 L\n2 BHK - 496 Sqft - 39 L\n3 BHK - 584 Sqft - 52 L\nPossession: Dec 2029 | RERA: P51700080045',amen:['Infinity Pool','Clubhouse','Gym','Bowling','Kids Play','Jogging Track','Banquet','Yoga'],loc:'Malang Road, Kalyan East. Station se 10 min, Kalyan-Shil Road touch.',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:2,area:'ke',areaName:'Kalyan East',name:'Saket World / Saket Anantam',price:'₹45 L onwards | 2,3 BHK',badge:'NEW LAUNCH',img:'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80',desc:'Saket Group ka premium project. Station ke paas, best connectivity.',config:'2 BHK - 55 L\n3 BHK - 75 L\nPossession: Dec 2028',amen:['Pool','Gym','Clubhouse','Garden','Parking'],loc:'Kalyan East Station 5 min.',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:3,area:'ke',areaName:'Kalyan East',name:'Regency Antilia Phase II',price:'₹52 L onwards | 2,3 BHK',badge:'TOWNSHIP',img:'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80',desc:'Regency Group ka luxury township, badi amenities.',config:'2 BHK - 52 L\n3 BHK - 72 L',amen:['Pool','Gym','Clubhouse','Theatre'],loc:'Kalyan East, Malang Road',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:4,area:'kw',areaName:'Kalyan West',name:'Sunteck Kalyan Harbour',price:'₹39.99 L onwards | 1,2 BHK',badge:'NEW LAUNCH',img:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80',desc:'Sunteck Realty - 7 Acre, 80% Open Space, 41 Floors, River View.',config:'1 BHK - 428 Sqft - 39.99 L\n2 BHK - 621 Sqft - 59.99 L\nPoss: Dec 2031 | RERA: P51700053312',amen:['River View','Pool','Podium Garden','Gym','Clubhouse'],loc:'Kalyan West, Station 10 min',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:5,area:'kw',areaName:'Kalyan West',name:'Godrej Riviera',price:'₹48.14 L onwards | 1,2 BHK',badge:'BRANDED',img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80',desc:'Godrej Properties ka trusted project.',config:'1 BHK - 48.14 L\n2 BHK - 65.35 L\nPoss: Dec 2026',amen:['Pool','Gym','Clubhouse','Kids Area'],loc:'Kalyan West, Station paas',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:6,area:'kw',areaName:'Kalyan West',name:'Tharwani Vedant Palacia',price:'₹1.12 Cr onwards | 2,3 BHK',badge:'LUXURY',img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80',desc:'Tharwani Group - Ready To Move Luxury.',config:'2 BHK - 1.12 Cr\n3 BHK - 1.45 Cr',amen:['Pool','Spa','Gym','Clubhouse'],loc:'Kalyan West',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:7,area:'de',areaName:'Dombivli East',name:'Lodha Opulis',price:'₹1.55 Cr onwards | 3 BHK',badge:'PREMIUM',img:'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80',desc:'Lodha Group ka premium 3 BHK, Palava ke paas.',config:'3 BHK - 1.55 Cr to 1.89 Cr\nPoss: May 2030',amen:['Pool','Gym','Clubhouse','Sports'],loc:'Dombivli East, Kalyan-Shil Road',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:8,area:'de',areaName:'Dombivli East',name:'Haware Swarajya - Davdi',price:'₹31.99 L onwards | 1,2,3 BHK',badge:'PRE-LAUNCH',img:'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80',desc:'Haware Group - 10 Acre, 70% Open Space.',config:'1 BHK - 31.99 L\n2 BHK - 49 L\n3 BHK - 68 L',amen:['Pool','Garden','Gym','Clubhouse'],loc:'Davdi Gaon, Dombivli East',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:9,area:'de',areaName:'Dombivli East',name:'Rustomjee Urban Woods',price:'₹49 L onwards | 1,2,3 BHK',badge:'BRANDED',img:'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80',desc:'Rustomjee - 8 Acre, Miyawaki Forest Concept.',config:'1 BHK - 49 L\n2 BHK - 65 L\n3 BHK - 85 L',amen:['Forest','Pool','Gym','Clubhouse'],loc:'Vicco Naka, Dombivli East',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:10,area:'de',areaName:'Dombivli East',name:'Crown Dombivli',price:'₹39 L onwards | 1,2 BHK',badge:'BUDGET',img:'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80',desc:'Budget me best RERA project.',config:'1 BHK - 39 L\n2 BHK - 59 L\nPoss: Aug 2027',amen:['Gym','Garden','Parking'],loc:'Dombivli East',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:11,area:'dw',areaName:'Dombivli West',name:'Lodha Palava City',price:'₹50 L onwards | 1,2,3 BHK',badge:'TOWNSHIP',img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80',desc:'India ka sabse bada township - School, Hospital, Mall sab andar.',config:'1 BHK - 50 L\n2 BHK - 70 L\n3 BHK - 95 L',amen:['School','Hospital','Mall','Pool','Gym'],loc:'Dombivli West / Kalyan Shil Road',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:12,area:'dw',areaName:'Dombivli West',name:'Splendor Westend',price:'Call For Price | 1,2 BHK',badge:'NEW LAUNCH',img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80',desc:'New Launch Dec 2025, Dombivli West.',config:'1 BHK - Call\n2 BHK - Call\nPoss: 2030',amen:['Pool','Gym','Clubhouse'],loc:'Dombivli West',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+{id:13,area:'dw',areaName:'Dombivli West',name:'Haware Amber Hills',price:'₹38 L onwards | 1,2 BHK',badge:'NEW',img:'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80',img2:'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80',img3:'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80',desc:'Haware Group - Vadvali, New Launch.',config:'1 BHK - 38 L\n2 BHK - 55 L',amen:['Pool','Gym','Garden'],loc:'Vadvali, Dombivli West',video:'https://www.youtube.com/embed/dQw4w9WgXcQ'},
+];
+
+function render(filter){
+let html='';
+let areas={ke:'📍 KALYAN EAST',kw:'📍 KALYAN WEST',de:'📍 DOMBIVLI EAST',dw:'📍 DOMBIVLI WEST'};
+['ke','kw','de','dw'].forEach(a=>{
+if(filter!='all' && filter!=a) return;
+html+=`<h2 class="sec-title">${areas[a]}</h2>`;
+projects.filter(p=>p.area==a).forEach(p=>{
+html+=`<div class="card" onclick="openDetail(${p.id})">
+<img src="${p.img}" onerror="this.src='https://picsum.photos/800/500?random=${p.id}'">
+<div class="card-body"><span class="badge">${p.badge}</span><h3>${p.name}</h3><div class="price">${p.price}</div><p style="color:#666;font-size:13px">${p.areaName}</p><p class="tap">👆 Tap Karke Full Details Dekho →</p></div></div>`;
+});
+});
+document.getElementById('list').innerHTML=html;
+}
+function openDetail(id){
+let p=projects.find(x=>x.id==id);
+document.getElementById('d-img').src=p.img;
+document.getElementById('d-name').innerText=p.name;
+document.getElementById('d-loc').innerText=p.areaName;
+document.getElementById('d-price').innerText=p.price;
+document.getElementById('d-desc').innerText=p.desc;
+document.getElementById('d-config').innerText=p.config;
+document.getElementById('d-location').innerText=p.loc;
+document.getElementById('d-badge').innerText=p.badge;
+document.getElementById('d-amen').innerHTML=p.amen.map(a=>`<span>${a}</span>`).join('');
+document.getElementById('d-gallery').innerHTML=`<img src="${p.img}"><img src="${p.img2}"><img src="${p.img3}">`;
+document.getElementById('d-video').src=p.video;
+document.getElementById('d-wa').href=`https://wa.me/918828121544?text=Hi%2C%20Mujhe%20${encodeURIComponent(p.name)}%20me%20Site%20Visit%20karni%20hai`;
+document.getElementById('detail').style.display='block';
+window.scrollTo(0,0);
+}
+function closeDetail(){document.getElementById('detail').style.display='none';document.getElementById('d-video').src='';}
 function show(area,btn){
 document.querySelectorAll('.filter button').forEach(b=>b.classList.remove('active'));
-btn.classList.add('active');
-document.querySelectorAll('.area').forEach(a=>{
-if(area=='all') a.style.display='block';
-else a.style.display = a.classList.contains(area) ? 'block' : 'none';
-});
-window.scrollTo({top:300,behavior:'smooth'});
+btn.classList.add('active');render(area);
 }
+render('all');
 </script>
 </body>
 </html>
+
+
+
